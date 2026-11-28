@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "2.8.0",
+  "versionCode": 31,
+  "versionName": "3.1.0",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "启用自动更新；修复各项体验问题",
+  "changelog": "领地城堡化视觉+全局UI字体样式精致化",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
