@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.7.0",
+  "versionCode": 28,
+  "versionName": "2.8.0",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "学习精简为4步；修复披风图标；优化伙伴图鉴；平衡资源奖励",
+  "changelog": "启用自动更新；修复各项体验问题",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
