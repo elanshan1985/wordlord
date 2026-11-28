@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "3.1.0",
+  "versionCode": 32,
+  "versionName": "3.2.0",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "领地城堡化视觉+全局UI字体样式精致化",
+  "changelog": "新增退出软件/检查更新按钮、十大疆域入口图标、下一个词按钮免滚动、日期与设备一致",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
