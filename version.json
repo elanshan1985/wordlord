@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "3.2.0",
+  "versionCode": 35,
+  "versionName": "3.5.0",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "新增退出软件/检查更新按钮、十大疆域入口图标、下一个词按钮免滚动、日期与设备一致",
+  "changelog": "图片练习按词性分类(仅可图片化词用图)、家长中心改密码与每日使用时长限制",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
