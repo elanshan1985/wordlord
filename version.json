@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "3.6.0",
+  "versionCode": 37,
+  "versionName": "3.7.0",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "修复鸿蒙/卓易通：原生插件注册、发音三级降级、更新失败手动安装引导",
+  "changelog": "例句音频播完才放行：暂停/继续、重听、超时兜底、跳过入口拦截",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
