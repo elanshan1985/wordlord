@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "3.5.0",
+  "versionCode": 36,
+  "versionName": "3.6.0",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "图片练习按词性分类(仅可图片化词用图)、家长中心改密码与每日使用时长限制",
+  "changelog": "修复鸿蒙/卓易通：原生插件注册、发音三级降级、更新失败手动安装引导",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
