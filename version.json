@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "3.7.0",
+  "versionCode": 38,
+  "versionName": "3.8.0",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "例句音频播完才放行：暂停/继续、重听、超时兜底、跳过入口拦截",
+  "changelog": "家长中心新增自定义优先学习单词：搜词库/手动添加、增删改、掌握前优先学",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
