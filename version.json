@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "3.8.0",
+  "versionCode": 39,
+  "versionName": "3.8.1",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "家长中心新增自定义优先学习单词：搜词库/手动添加、增删改、掌握前优先学",
+  "changelog": "角色立绘调整：披风侠改为大头小身Q版，涂山宇及其他狐狸角色统一改为小狐狸形象",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
