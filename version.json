@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "3.8.1",
+  "versionCode": 40,
+  "versionName": "3.8.2",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "角色立绘调整：披风侠改为大头小身Q版，涂山宇及其他狐狸角色统一改为小狐狸形象",
+  "changelog": "修复鸿蒙/卓易通应用内更新：下载后校验安装包、确认系统安装器、失败时提供浏览器安装兜底与版本检查",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
