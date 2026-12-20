@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "3.8.2",
+  "versionCode": 42,
+  "versionName": "3.9.1",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "修复鸿蒙/卓易通应用内更新：下载后校验安装包、确认系统安装器、失败时提供浏览器安装兜底与版本检查",
+  "changelog": "预置起步进度：默认已掌握 70 个基础词，打开即跳过最基础一批；已有进度≥70词则完全不覆盖",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
