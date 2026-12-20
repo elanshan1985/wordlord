@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "3.9.1",
+  "versionCode": 43,
+  "versionName": "3.9.2",
   "apkUrl": "https://raw.githubusercontent.com/elanshan1985/wordlord/main/wordlord.apk",
-  "changelog": "预置起步进度：默认已掌握 70 个基础词，打开即跳过最基础一批；已有进度≥70词则完全不覆盖",
+  "changelog": "修复例句无法播放：重写原生TTS链路（监听串行化+代次防串音+超时兜底），石精改为圆滚滚带眼睛的Q版石头；加固存档，更新后进度不重置",
   "forceUpdate": false,
   "minSupportedVersionCode": 20
 }
